@@ -5,7 +5,7 @@ orbs:
   prodsec: snyk/prodsec-orb@1
   snyk: snyk/snyk@2
   # Third-party orbs: always pin an exact version
-  node: circleci/node@7.2.1
+  node: circleci/node@7.3.0
 
 defaults: &defaults
   resource_class: small
